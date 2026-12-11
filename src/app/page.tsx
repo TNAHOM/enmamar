@@ -7,13 +7,11 @@ export default function Home() {
       <LandingPage />
 
       <div className="w-full py-12">
-        <div className="w-5/6 sm:w-5/6 mx-auto px-4 lg:px-8 pb-8">
-          <div className="rounded-3xl bg-gradient-to-br from-purple-700 via-purpleStandard to-purple-900 px-6 py-16 sm:py-20 text-center text-white">
-            <div className="flex items-center justify-center gap-3">
-              <Clock className="w-8 h-8 sm:w-10 sm:h-10" />
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold">
-                Coming Soon
-              </h2>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex justify-start">
+            <div className="-rotate-3 inline-flex items-center gap-3 rounded-lg bg-gradient-to-br from-purple-700 via-purpleStandard to-purple-900 px-6 py-4 text-white shadow-lg">
+              <Clock className="w-7 h-7" />
+              <h2 className="text-2xl font-light">Coming Soon</h2>
             </div>
           </div>
         </div>
